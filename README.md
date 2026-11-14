@@ -7,7 +7,7 @@
 <div align="center">
 
 <a href="https://github.com/Abdeltoto">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=FF6B6B&center=true&vCenter=true&repeat=true&width=620&height=32&lines=I+debugged+lions+before+Python+existed;PhD+%2B+DMV+%E2%86%92+petri+dishes+%E2%86%92+pull+requests;RAG+architect+%C2%B7+professional+tab+hoarder;Automate+the+boring.+Amplify+the+human.;64+countries+%C2%B7+300%2B+papers%2Fyear+%C2%B7+%E2%88%9E+coffee" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=FF6B6B&center=true&vCenter=true&repeat=true&width=620&height=32&lines=I+debugged+lions+before+Python+existed;PhD+%2B+DMV+%E2%86%92+petri+dishes+%E2%86%92+pull+requests;RAG+architect+%C2%B7+professional+tab+hoarder;Automate+the+boring.+Amplify+the+human.;64+countries+%C2%B7+300%2B+papers%2Fyear+%C2%B7+%E2%88%9E+coffee;Now+teaching%3A+Token+Training+%E2%86%92+13%C3%97+less+AI+quota" alt="Typing SVG" />
 </a>
 
 <br><br>
@@ -94,6 +94,95 @@ class AbdelAtia:
 </td>
 </tr>
 </table>
+
+<img src="assets/wave-divider.svg" width="100%" />
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- TEACHING -->
+<!-- ═══════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+## 🎬 i also teach — *Token Training*
+
+*A free course I built end to end, because nobody's AI quota should die on a Wednesday.*
+
+<br>
+
+<a href="https://www.youtube.com/playlist?list=PLdE5DvD_0bLY">
+  <img src="assets/token-training-banner.jpg" alt="Token Training — spend up to 13× less AI quota, same work, no extra tool" width="100%" />
+</a>
+
+<br><br>
+
+<a href="https://www.youtube.com/playlist?list=PLdE5DvD_0bLY"><img src="https://img.shields.io/badge/▶_WATCH-English_playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0f172a" height="36" /></a>
+&nbsp;
+<a href="https://www.youtube.com/playlist?list=PLI9O3HHNvPDI"><img src="https://img.shields.io/badge/▶_REGARDER-Playlist_française-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0f172a" height="36" /></a>
+
+<br>
+
+<a href="https://www.youtube.com/playlist?list=PLOXm102b5wA0"><img src="https://img.shields.io/badge/Shorts_EN-12_×_under_30s-FF6B6B?style=flat-square&logo=youtubeshorts&logoColor=white&labelColor=0f172a" /></a>
+<a href="https://www.youtube.com/playlist?list=PLKaJxX9slcfE"><img src="https://img.shields.io/badge/Shorts_FR-12_×_moins_de_30s-FF6B6B?style=flat-square&logo=youtubeshorts&logoColor=white&labelColor=0f172a" /></a>
+<img src="https://img.shields.io/badge/works_with-Cursor_·_Claude_Code_·_Devin_·_Gemini-8B5CF6?style=flat-square&labelColor=0f172a" />
+
+</div>
+
+<br>
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+```python
+# the whole course, in one line
+cost = steps * pages * price_per_page
+
+# three families of habits, one per factor
+fewer_steps  = "one topic, one chat · subagents"    # ep. 4 · 7
+fewer_pages  = "@file, lean rules, MCP on a diet"   # ep. 5
+cheaper_step = "bike for errands, truck for moves"  # ep. 6
+```
+
+</td>
+<td width="45%" valign="top" align="center">
+
+<br>
+
+| | before | after |
+|:--|:-:|:-:|
+| 💸 same task | $4.50 | **$0.35** |
+| 🐛 same bug | $1.80 | **$0.36** |
+| 📅 quota lasts until | Wednesday | **Friday** |
+
+<sub>No new tool. No new subscription. Just habits.</sub>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📺 episode guide — 12 episodes, each with its Short</b></summary>
+
+<br>
+
+| # | Episode | Short |
+|:-:|:--|:-:|
+| 0 | [13× cheaper, no new tools](https://youtu.be/CehHGxY_NzY) | [▶](https://youtu.be/fjNDyDiX4mc) |
+| 1 | [Coins, in/out, cache](https://youtu.be/YAglbGdh-QU) | [▶](https://youtu.be/csToSTzUOXI) |
+| 2 | [AI has no memory](https://youtu.be/HKsjxkyvqSk) | [▶](https://youtu.be/wvph3j4hieQ) |
+| 3 | [Three habit families](https://youtu.be/NZ3liOiEwOE) | [▶](https://youtu.be/lv2p6ZbacOQ) |
+| 4 | [One topic, one chat](https://youtu.be/7hou3dPtj7E) | [▶](https://youtu.be/eIwIPA5Oh3k) |
+| 5 | [@file, rules, MCP](https://youtu.be/y6YaSE73dF8) | [▶](https://youtu.be/I7-1YTwDsR0) |
+| 6 | [Bike or truck?](https://youtu.be/iy8yCqdAubg) | [▶](https://youtu.be/63qg2iofOkA) |
+| 7 | [Subagents & governance](https://youtu.be/jd1wOBOMtuI) | [▶](https://youtu.be/dr7yVzCIRMw) |
+| 8 | [Same habits, other apps](https://youtu.be/S1rkJHzebxk) | [▶](https://youtu.be/kLKynQvfrX8) |
+| 9 | [5 costly mistakes](https://youtu.be/QLXbQywilkY) | [▶](https://youtu.be/lad6MpM3Lhw) |
+| 10 | [5-question quiz](https://youtu.be/faovE9J84n8) | [▶](https://youtu.be/Qii6kQ_50-E) |
+| 11 | [Your action plan](https://youtu.be/LA3HjN8m_Uk) | [▶](https://youtu.be/FYab8sENUTU) |
+
+<sub>🇫🇷 Version française : <a href="https://www.youtube.com/playlist?list=PLI9O3HHNvPDI">Formation tokens</a> · <a href="https://www.youtube.com/playlist?list=PLKaJxX9slcfE">les Shorts</a></sub>
+
+</details>
 
 <img src="assets/wave-divider.svg" width="100%" />
 
@@ -560,7 +649,7 @@ Built with ☕ + 🐍 + 🤖 · Certified by IBM + Harvard
 
 <br>
 
-**Last update:** July 21, 2026
+**Last update:** November 13, 2026
 
 *No GPU was harmed. Several lions were professionally consulted.*
 
