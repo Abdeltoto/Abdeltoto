@@ -17,13 +17,13 @@
 
 <br>
 
-<img src="assets/oss-strip.svg" alt="31 merged · 25 upstream · 13 reviews" width="85%" />
+<img src="assets/oss-strip.svg" alt="43 merged · 26 upstream · 8 reviews" width="85%" />
 
 <br>
 
 <img src="https://komarev.com/ghpvc/?username=Abdeltoto&color=00D9FF&style=flat-square&label=VIEWS" />
-<img src="https://img.shields.io/badge/public_repos-92-8B5CF6?style=flat-square&labelColor=0f172a" />
-<img src="https://img.shields.io/badge/snapshot-July_21_2026-64748b?style=flat-square&labelColor=0f172a" />
+<img src="https://img.shields.io/github/followers/Abdeltoto?style=flat-square&color=8B5CF6&labelColor=0f172a&label=followers" />
+<a href="https://www.youtube.com/@abdelatia"><img src="https://img.shields.io/badge/YouTube-@abdelatia-FF0000?style=flat-square&logo=youtube&logoColor=white&labelColor=0f172a" /></a>
 
 </div>
 
@@ -109,20 +109,20 @@ class AbdelAtia:
 
 <br>
 
-<a href="https://www.youtube.com/playlist?list=PLdE5DvD_0bLY">
+<a href="https://www.youtube.com/@abdelatia/playlists">
   <img src="assets/token-training-banner.jpg" alt="Token Training — spend up to 13× less AI quota, same work, no extra tool" width="100%" />
 </a>
 
 <br><br>
 
-<a href="https://www.youtube.com/playlist?list=PLdE5DvD_0bLY"><img src="https://img.shields.io/badge/▶_WATCH-English_playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0f172a" height="36" /></a>
+<a href="https://www.youtube.com/@abdelatia/playlists"><img src="https://img.shields.io/badge/▶_WATCH-English_playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0f172a" height="36" /></a>
 &nbsp;
-<a href="https://www.youtube.com/playlist?list=PLI9O3HHNvPDI"><img src="https://img.shields.io/badge/▶_REGARDER-Playlist_française-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0f172a" height="36" /></a>
+<a href="https://www.youtube.com/@abdelatia/playlists"><img src="https://img.shields.io/badge/▶_REGARDER-Playlist_française-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0f172a" height="36" /></a>
 
 <br>
 
-<a href="https://www.youtube.com/playlist?list=PLOXm102b5wA0"><img src="https://img.shields.io/badge/Shorts_EN-12_×_under_30s-FF6B6B?style=flat-square&logo=youtubeshorts&logoColor=white&labelColor=0f172a" /></a>
-<a href="https://www.youtube.com/playlist?list=PLKaJxX9slcfE"><img src="https://img.shields.io/badge/Shorts_FR-12_×_moins_de_30s-FF6B6B?style=flat-square&logo=youtubeshorts&logoColor=white&labelColor=0f172a" /></a>
+<a href="https://www.youtube.com/@abdelatia/playlists"><img src="https://img.shields.io/badge/Shorts_EN-12_×_under_30s-FF6B6B?style=flat-square&logo=youtubeshorts&logoColor=white&labelColor=0f172a" /></a>
+<a href="https://www.youtube.com/@abdelatia/playlists"><img src="https://img.shields.io/badge/Shorts_FR-12_×_moins_de_30s-FF6B6B?style=flat-square&logo=youtubeshorts&logoColor=white&labelColor=0f172a" /></a>
 <img src="https://img.shields.io/badge/works_with-Cursor_·_Claude_Code_·_Devin_·_Gemini-8B5CF6?style=flat-square&labelColor=0f172a" />
 
 </div>
@@ -180,7 +180,7 @@ cheaper_step = "bike for errands, truck for moves"  # ep. 6
 | 10 | [5-question quiz](https://youtu.be/faovE9J84n8) | [▶](https://youtu.be/Qii6kQ_50-E) |
 | 11 | [Your action plan](https://youtu.be/LA3HjN8m_Uk) | [▶](https://youtu.be/FYab8sENUTU) |
 
-<sub>🇫🇷 Version française : <a href="https://www.youtube.com/playlist?list=PLI9O3HHNvPDI">Formation tokens</a> · <a href="https://www.youtube.com/playlist?list=PLKaJxX9slcfE">les Shorts</a></sub>
+<sub>🇫🇷 Version française : <a href="https://www.youtube.com/@abdelatia/playlists">Formation tokens</a> · <a href="https://www.youtube.com/@abdelatia/playlists">les Shorts</a></sub>
 
 </details>
 
@@ -241,7 +241,7 @@ Multimodal RAG ingestion: Docling CLI → Python API ([#261](https://github.com/
 <br>
 
 <details>
-<summary><b>📦 full merge log — 25 upstream repos (+ 6 on Abdeltoto repos = 31 total)</b></summary>
+<summary><b>📦 full merge log — 26 upstream PRs (+ 17 on Abdeltoto repos = 43 total)</b></summary>
 
 <br>
 
@@ -253,6 +253,7 @@ Multimodal RAG ingestion: Docling CLI → Python API ([#261](https://github.com/
 | [awesome-neuroscience](https://github.com/analyticalmonk/awesome-neuroscience) | <img src="https://img.shields.io/badge/1.7K-FFC700?style=flat-square&labelColor=0f172a" /> | 1 | DeepLabCut, CaImAn, Elephant |
 | [eLabFTW](https://github.com/elabftw/elabftw) | <img src="https://img.shields.io/badge/1.4K-FFC700?style=flat-square&labelColor=0f172a" /> | 1 | ELN account-creation security ([#6786](https://github.com/elabftw/elabftw/pull/6786)) |
 | [SuperDoc](https://github.com/superdoc-dev/superdoc) | <img src="https://img.shields.io/badge/905-FFC700?style=flat-square&labelColor=0f172a" /> | 8 | Full OMML→MathML conversion stack |
+| [frictionless-py](https://github.com/frictionlessdata/frictionless-py) | <img src="https://img.shields.io/badge/861-FFC700?style=flat-square&labelColor=0f172a" /> | 1 | Parallel validation scope docs ([#1775](https://github.com/frictionlessdata/frictionless-py/pull/1775)) |
 | [PyLabRobot](https://github.com/PyLabRobot/pylabrobot) | <img src="https://img.shields.io/badge/483-FFC700?style=flat-square&labelColor=0f172a" /> | 1 | Thermocycler hold-time error ([#1010](https://github.com/PyLabRobot/pylabrobot/pull/1010)) |
 | [awesome-computational-biology](https://github.com/inoue0426/awesome-computational-biology) | <img src="https://img.shields.io/badge/146-FFC700?style=flat-square&labelColor=0f172a" /> | 1 | Curated comp-bio tools |
 | [gsd-for-cursor](https://github.com/rmindel/gsd-for-cursor) | <img src="https://img.shields.io/badge/84-FFC700?style=flat-square&labelColor=0f172a" /> | 1 | Fixed hooks path `~/.cursor/` ([#3](https://github.com/rmindel/gsd-for-cursor/pull/3)) |
@@ -266,18 +267,18 @@ Multimodal RAG ingestion: Docling CLI → Python API ([#261](https://github.com/
 
 <br>
 
-**Recent upstream merges:** [SCHNAPPs #8](https://github.com/C3BI-pasteur-fr/UTechSCB-SCHNAPPs/pull/8) <img src="https://img.shields.io/badge/26★-FFC700?style=flat-square&labelColor=0f172a" /> · 2026-06-20 · [q2-dada2 #191](https://github.com/qiime2/q2-dada2/pull/191) <img src="https://img.shields.io/badge/24★-FFC700?style=flat-square&labelColor=0f172a" /> · 2026-06-04 · [awesome-neuroscience #34](https://github.com/analyticalmonk/awesome-neuroscience/pull/34) <img src="https://img.shields.io/badge/1.7K★-FFC700?style=flat-square&labelColor=0f172a" /> · 2026-05-23
+**Recent upstream merges:** [frictionless-py #1775](https://github.com/frictionlessdata/frictionless-py/pull/1775) <img src="https://img.shields.io/badge/861★-FFC700?style=flat-square&labelColor=0f172a" /> · 2026-11-24 · [SCHNAPPs #8](https://github.com/C3BI-pasteur-fr/UTechSCB-SCHNAPPs/pull/8) <img src="https://img.shields.io/badge/26★-FFC700?style=flat-square&labelColor=0f172a" /> · 2026-06-20 · [q2-dada2 #191](https://github.com/qiime2/q2-dada2/pull/191) <img src="https://img.shields.io/badge/24★-FFC700?style=flat-square&labelColor=0f172a" /> · 2026-06-04
 
-**Open upstream PRs:** [frictionless-py #1775](https://github.com/frictionlessdata/frictionless-py/pull/1775) / [#1776](https://github.com/frictionlessdata/frictionless-py/pull/1776) <img src="https://img.shields.io/badge/834★-FFC700?style=flat-square&labelColor=0f172a" /> · [biopython #5176](https://github.com/biopython/biopython/pull/5176) <img src="https://img.shields.io/badge/5.1K★-FFC700?style=flat-square&labelColor=0f172a" />
+**Open upstream PRs:** [awesome-mcp-servers #19078](https://github.com/punkpeye/awesome-mcp-servers/pull/19078) <img src="https://img.shields.io/badge/99K★-FFC700?style=flat-square&labelColor=0f172a" /> · [blueprint #8053](https://github.com/palantir/blueprint/pull/8053) / [#8054](https://github.com/palantir/blueprint/pull/8054) <img src="https://img.shields.io/badge/22K★-FFC700?style=flat-square&labelColor=0f172a" /> · [biopython #5175](https://github.com/biopython/biopython/pull/5175) / [#5176](https://github.com/biopython/biopython/pull/5176) / [#5177](https://github.com/biopython/biopython/pull/5177) <img src="https://img.shields.io/badge/5.3K★-FFC700?style=flat-square&labelColor=0f172a" /> · [frictionless-py #1776](https://github.com/frictionlessdata/frictionless-py/pull/1776) <img src="https://img.shields.io/badge/861★-FFC700?style=flat-square&labelColor=0f172a" />
 
 **Closed without merge (reopenable):** [airflow #67933](https://github.com/apache/airflow/pull/67933) <img src="https://img.shields.io/badge/46K★-FFC700?style=flat-square&labelColor=0f172a" /> · [scipy #25294](https://github.com/scipy/scipy/pull/25294) <img src="https://img.shields.io/badge/15K★-FFC700?style=flat-square&labelColor=0f172a" />
 
-<sub>Totals from <code>author:Abdeltoto is:pr is:merged</code> · ★ counts live from GitHub — Jul 2026</sub>
+<sub>Totals from <code>author:Abdeltoto is:pr is:merged</code> · ★ counts from GitHub — Dec 2026</sub>
 
 </details>
 
 <details>
-<summary><b>🔍 code reviews — 13 PRs on third-party OSS</b></summary>
+<summary><b>🔍 code reviews — 8 PRs on third-party OSS</b></summary>
 
 <br>
 
@@ -551,6 +552,19 @@ Impact: "Zero manual intervention"
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+**🧩 [Patchwork](https://github.com/Abdeltoto/patchwork-filemaker-mcp)** `OPEN SOURCE · NEW`
+
+```yaml
+What: MCP server that lets your AI agent edit FileMaker — fields, scripts, layouts, value lists, themes
+Works with: Claude Code · Cursor · Codex · Antigravity
+Promise: "every change checked and reversible"
+```
+
+</td>
+</tr>
 </table>
 
 <img src="assets/wave-divider.svg" width="100%" />
@@ -570,9 +584,7 @@ Impact: "Zero manual intervention"
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.demolab.com/?user=Abdeltoto&theme=tokyonight&hide_border=true&border_radius=10" width="48%" />
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api?username=Abdeltoto&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&border_radius=10" width="48%" />
+<img src="https://github-readme-streak-stats.demolab.com/?user=Abdeltoto&theme=tokyonight&hide_border=true&border_radius=10" width="60%" />
 
 </div>
 
@@ -649,7 +661,7 @@ Built with ☕ + 🐍 + 🤖 · Certified by IBM + Harvard
 
 <br>
 
-**Last update:** November 13, 2026
+**Last update:** December 3, 2026
 
 *No GPU was harmed. Several lions were professionally consulted.*
 
