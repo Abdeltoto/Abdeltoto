@@ -210,9 +210,19 @@ Multimodal RAG ingestion: Docling CLI → Python API ([#261](https://github.com/
 
 <img src="assets/wave-divider.svg" width="100%" alt="" />
 
-## 🎬 i also teach — *Token Training*
+## 🎬 i also teach
 
-*A free course I built end to end, because nobody's AI quota should die on a Wednesday.*
+*Free courses, built end to end, in English and French.*
+
+| | Course | What you learn | Status |
+|:-:|:--|:--|:-:|
+| 🪙 | [**Token Training**](https://www.youtube.com/@abdelatia/playlists) | Spend up to 13× less AI quota — same work, no new tool | ✅ 12 episodes + Shorts |
+| 🧬 | [**Bioinformatics — from sequence to interpretation**](https://www.youtube.com/@abdelatia/playlists) <br><sub>🇫🇷 *Bio-informatique : de la séquence à l'interprétation*</sub> | From raw sequencing data to biological interpretation | ✅ on YouTube |
+| 🏗️ | **Building Software with AI — from business need to production** <br><sub>🇫🇷 *Développer un logiciel avec l'IA, du besoin métier à la production*</sub> | The full SDLC with AI: requirements → design → code → tests → deployment | 🎬 in production |
+
+### 🪙 Token Training
+
+*Because nobody's AI quota should die on a Wednesday.*
 
 <a href="https://www.youtube.com/@abdelatia/playlists">
   <img src="assets/token-training-banner.jpg" alt="Token Training — spend up to 13× less AI quota, same work, no extra tool" width="100%" />
