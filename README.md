@@ -16,7 +16,7 @@
 <a href="https://www.youtube.com/@abdelatia"><img src="https://img.shields.io/badge/YouTube-@abdelatia-FF0000?style=flat-square&logo=youtube&logoColor=white&labelColor=0f172a" alt="YouTube @abdelatia" /></a>
 <a href="https://orcid.org/0009-0005-1245-5592"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
 <a href="https://tamereia.com/"><img src="https://img.shields.io/badge/Website-00D9FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<img src="https://img.shields.io/github/followers/Abdeltoto?style=flat-square&color=8B5CF6&labelColor=0f172a&label=followers" alt="GitHub followers" />
+<img src="https://komarev.com/ghpvc/?username=Abdeltoto&color=8B5CF6&style=flat-square&label=visitors" alt="Profile visitors" />
 
 <br><br>
 
